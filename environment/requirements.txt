@@ -1,0 +1,13 @@
+# Exact validated versions will replace these placeholders before archival release.
+numpy
+pandas
+scipy
+matplotlib
+torch
+torchaudio
+librosa
+soundfile
+pystoi
+pesq
+tqdm
+PyYAML
