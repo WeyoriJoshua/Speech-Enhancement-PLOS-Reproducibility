@@ -1,0 +1,9 @@
+system,seed,output_dir,metric,best_epoch,last_epoch,best_metric,history_best_metric,bad_epochs,seed_ok,best_epoch_ok,best_value_ok,history_ok,stop_ok,status
+A0,2026,a0_voicebank_seed2026,val_loss,59,71,0.0169419423402005,0.0169419423402005,12,True,True,True,True,True,PASS
+A0,3407,a0_voicebank_seed3407,val_loss,76,88,0.0168982486259317,0.0168982486259317,12,True,True,True,True,True,PASS
+A2,2026,a2_contextual_phaseaware_seed2026,val_total,78,90,0.026353617530041,0.026353617530041,12,True,True,True,True,True,PASS
+A2,3407,a2_contextual_phaseaware_seed3407,val_total,39,51,0.0267521151960296,0.0267521151960296,12,True,True,True,True,True,PASS
+A3,2026,a3_snr_conditioned_seed2026,val_total,98,100,0.0276069565544892,0.0276069565544892,2,True,True,True,True,True,PASS
+A3,3407,a3_snr_conditioned_seed3407,val_total,86,98,0.0275567761878639,0.0275567761878639,12,True,True,True,True,True,PASS
+A5,2026,a5_snr_adaptive_adversarial_seed2026,val_base_total,93,100,0.028177185665391,0.028177185665391,7,True,True,True,True,True,PASS
+A5,3407,a5_snr_adaptive_adversarial_seed3407,val_base_total,58,70,0.0288246196613415,0.0288246196613415,12,True,True,True,True,True,PASS
