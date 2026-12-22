@@ -110,7 +110,7 @@ def portableize_text(path: Path) -> bool:
     text = text.replace(OLD.replace("\\", "\\\\"), "${SPEECH_PROJECT_ROOT}".replace("\\$", "$"))
 
     # Replace abbreviated Windows example used in docs.
-    text = text.replace(r'D:\...\', r'<PROJECT_ROOT>\')
+    text = text.replace("D:\\\\...\\\\", "<PROJECT_ROOT>\\\\")
 
     if text != original:
         path.write_text(text, encoding="utf-8", newline="\n")
