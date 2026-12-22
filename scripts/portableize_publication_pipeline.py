@@ -20,7 +20,7 @@ OLD = r"D:\PAPERS\SPEECH\low_snr_speech_enhancement"
 
 PY_SUFFIXES = {".py"}
 PS_SUFFIXES = {".ps1"}
-TEXT_SUFFIXES = {".json", ".md", ".txt", ".yaml", ".yml"}
+TEXT_SUFFIXES = {".json", ".md", ".txt", ".yaml", ".yml", ".ipynb"}
 
 GENERATED_LOCAL_REPORTS = [
     PIPELINE / "preflight_report.csv",
@@ -96,6 +96,23 @@ def portableize_powershell(path: Path) -> bool:
     text = pattern.sub(repl, text)
 
     if text != original:
+        if path.suffix.lower() == ".ipynb" and "os.environ" in text:
+            # Add "import os" to the first code cell if not already present.
+            try:
+                data = json.loads(text)
+                has_os = any(
+                    cell.get("cell_type") == "code" and
+                    any(re.match(r"^\s*import\s+os\b", line) for line in cell.get("source", []))
+                    for cell in data.get("cells", [])
+                )
+                if not has_os:
+                    for cell in data.get("cells", []):
+                        if cell.get("cell_type") == "code":
+                            cell["source"] = ["import os\n"] + cell.get("source", [])
+                            break
+                    text = json.dumps(data, ensure_ascii=False, indent=1) + "\n"
+            except Exception:
+                pass
         path.write_text(text, encoding="utf-8", newline="\n")
         return True
     return False
@@ -105,9 +122,20 @@ def portableize_text(path: Path) -> bool:
     text = path.read_text(encoding="utf-8", errors="replace")
     original = text
 
-    # Public docs/configs should contain a portable token, not a machine path.
-    text = text.replace(OLD, "${SPEECH_PROJECT_ROOT}".replace("\\$", "$"))
-    text = text.replace(OLD.replace("\\", "\\\\"), "${SPEECH_PROJECT_ROOT}".replace("\\$", "$"))
+    # Public docs/configs/notebooks should contain a portable token, not a machine path.
+    token = "${SPEECH_PROJECT_ROOT}".replace("\\$", "$")
+    text = text.replace(OLD, token)
+    text = text.replace(OLD.replace("\\", "\\\\"), token)
+
+    # Notebook JSON may contain escaped Python source strings.
+    text = text.replace(
+        'Path(r\"D:\\\\PAPERS\\\\SPEECH\\\\low_snr_speech_enhancement\")',
+        'Path(os.environ[\"SPEECH_PROJECT_ROOT\"])'
+    )
+    text = text.replace(
+        'Path(r\\\"D:\\\\\\\\PAPERS\\\\\\\\SPEECH\\\\\\\\low_snr_speech_enhancement\\\")',
+        'Path(os.environ[\\\"SPEECH_PROJECT_ROOT\\\"])'
+    )
 
     # Replace abbreviated Windows example used in docs.
     text = text.replace("D:\\\\...\\\\", "<PROJECT_ROOT>\\\\")
