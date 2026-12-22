@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets / local-only configuration
+.env
+*.key
+*.pem
+secrets.*
+local_config.*
+
+# Raw third-party datasets
+data/
+datasets/
+DNS-Challenge/datasets/
+LibriSpeech/
+VoiceBank/
+DEMAND/
+
+# Temporary outputs
+tmp/
+cache/
+logs/
+wandb/
+runs/
+
+# Temporary model artifacts
+*.ckpt.tmp
+*.pth.tmp
+*.pt.tmp
