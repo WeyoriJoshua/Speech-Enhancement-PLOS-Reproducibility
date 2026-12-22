@@ -1,0 +1,7 @@
+model,checkpoint,checkpoint_epoch,inference_params,cases,median_rtf,protocol
+A0,checkpoints/A0/best.pt,53,1811729,18340,0.0127285430953638,chunked_2.56s_overlap_0.64s
+A1,checkpoints/A1/best.pt,13,1811763,18340,0.0126491007074918,chunked_2.56s_overlap_0.64s
+A2,checkpoints/A2/best.pt,62,2407604,18340,0.0138060867282492,chunked_2.56s_overlap_0.64s
+A3,checkpoints/A3/best.pt,86,2456725,18340,0.0143658653639668,chunked_2.56s_overlap_0.64s
+A4,checkpoints/A4/best.pt,95,2456725,18340,0.0156945799155013,chunked_2.56s_overlap_0.64s
+A5,checkpoints/A5/best.pt,58,2456725,18340,0.0150877370322474,chunked_2.56s_overlap_0.64s
