@@ -1,0 +1,26 @@
+{
+  "project_root": "${SPEECH_PROJECT_ROOT}",
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "systems": {
+    "A0": {
+      "output_token": "a0_voicebank",
+      "selected_source": null
+    },
+    "A2": {
+      "output_token": "a2_contextual_phaseaware",
+      "selected_source": null
+    },
+    "A3": {
+      "output_token": "a3_snr_conditioned",
+      "selected_source": null
+    },
+    "A5": {
+      "output_token": "a5_snr_adaptive_adversarial",
+      "selected_source": null
+    }
+  }
+}

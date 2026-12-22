@@ -39,3 +39,16 @@ runs/
 *.ckpt.tmp
 *.pth.tmp
 *.pt.tmp
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Accidental local pipeline copies
+publication_pipeline_TEMP/

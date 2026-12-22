@@ -1,0 +1,192 @@
+[
+  {
+    "path": "00_PREFLIGHT.py",
+    "size_bytes": 2413,
+    "sha256": "204787bf34071bcb758ccbf6225b7f2588cbe560496aa9adc67f884892d408a1"
+  },
+  {
+    "path": "DEPENDENCIES.md",
+    "size_bytes": 991,
+    "sha256": "911d2005fbb22edd5f70230756abeb486358854e91d52704edb79c708e531297"
+  },
+  {
+    "path": "README_START_HERE.md",
+    "size_bytes": 2558,
+    "sha256": "efebd53cd08f7a77abd67c09940c853bbd011498517c63fbf96462cf8e4fe00a"
+  },
+  {
+    "path": "analysis/29_FINAL_Ablation_Claims.ipynb",
+    "size_bytes": 15347,
+    "sha256": "4e37aaf2b292ff3c39be16759ee4d2a3c2b83378f26b3ba9bc19fe817e1ffddb"
+  },
+  {
+    "path": "baselines/README_BASELINES.md",
+    "size_bytes": 1984,
+    "sha256": "6dab9d3da490cd567b12041f0c28b8bb8e4f562994ce47e62ad02f04780967fe"
+  },
+  {
+    "path": "baselines/baseline_registry.json",
+    "size_bytes": 2161,
+    "sha256": "d5a239e22909431403ef2c1b344fc5dd6d643aa401035fb5a08a6505f80e65eb"
+  },
+  {
+    "path": "baselines/evaluate_external_output_dir.py",
+    "size_bytes": 2401,
+    "sha256": "c58a7f32072ab4d7abbe61dce287fd3c1d148f4d55d75c25927769228c652b45"
+  },
+  {
+    "path": "baselines/prepare_frozen_baseline_inputs.py",
+    "size_bytes": 1227,
+    "sha256": "7ae9ead9ac4d68681245be55c4e704ebefa7a731f967decce88c54c9f2c43480"
+  },
+  {
+    "path": "baselines/run_metricganplus_all.ps1",
+    "size_bytes": 685,
+    "sha256": "fde19e1f0d6b5dab16495311544dd96426f80773651f69f8b8ab5af23464651c"
+  },
+  {
+    "path": "baselines/run_metricganplus_batch.py",
+    "size_bytes": 3861,
+    "sha256": "598cf8df67b7052b75cb3c10a9b28600d8fa438722e86890d8733bee5df3e389"
+  },
+  {
+    "path": "baselines/setup_official_baselines.ps1",
+    "size_bytes": 965,
+    "sha256": "ceca5a749d4f7f86ff2e69c113aa07ff4f5a5c84c700493af64d5de695395416"
+  },
+  {
+    "path": "config/publication_pipeline.json",
+    "size_bytes": 1370,
+    "sha256": "c940f008fc8c2e978641b1358a6a5a385b0124bc2f88b33481a14fbd9b2062c8"
+  },
+  {
+    "path": "controls/README_A4M_CONTROL.md",
+    "size_bytes": 1312,
+    "sha256": "42dd888a26e8b42e62f72003f3d8e2c60cafb07f9a1954d0d6488ca5e1b7f57a"
+  },
+  {
+    "path": "controls/eval_custom_generator_batch.py",
+    "size_bytes": 5096,
+    "sha256": "1f88388bda84e368596088a680969245bdfe01a4dad12729e7f54afd69c5bd4a"
+  },
+  {
+    "path": "controls/prepare_A4M_matched_fixed.py",
+    "size_bytes": 6234,
+    "sha256": "2677f66b69d744ccb16fd0d64c9584ff0d5a999f3e563fa3866435ab1f58c9f9"
+  },
+  {
+    "path": "diagnostics/30_oracle_snr_batch.py",
+    "size_bytes": 6384,
+    "sha256": "3f0a22b70807dc7fb4afdb0d5316b070d7c158f25ecdee0f615514763d797388"
+  },
+  {
+    "path": "diagnostics/31_ORACLE_SNR_Analysis.ipynb",
+    "size_bytes": 6069,
+    "sha256": "1fda23cf92d4de31738a7c56f48759065ec77ef64bdab3f800950cefe2e8c00f"
+  },
+  {
+    "path": "diagnostics/publication_common.py",
+    "size_bytes": 2022,
+    "sha256": "1ca522fe0f8a7da82681ca18daeed6d82d57c37e298635749d5e860ef6163543"
+  },
+  {
+    "path": "diagnostics/run_oracle_snr_all.ps1",
+    "size_bytes": 738,
+    "sha256": "0c3cebd6be2b75b0cd492b753232649fbabc8d7f702e0e30f24596252ac7f8ae"
+  },
+  {
+    "path": "external_eval/32_asr_wer_batch.py",
+    "size_bytes": 6861,
+    "sha256": "d26fa952b962a4055bae361edd3d8da24e5f899484cea348486ab193ec6d8c70"
+  },
+  {
+    "path": "external_eval/33_efficiency_benchmark.py",
+    "size_bytes": 4732,
+    "sha256": "4a3fec159e745809df50636239dee5ac60c69fc3e180221facc3e4ec7c7e9d77"
+  },
+  {
+    "path": "external_eval/34_export_dnsmos_audio_batch.py",
+    "size_bytes": 3623,
+    "sha256": "1a886406602a5a480e0818cb09eef605058b5e905d31e8640aaca9ec1983a93d"
+  },
+  {
+    "path": "external_eval/35_FAILURE_CASE_VISUALS.ipynb",
+    "size_bytes": 4348,
+    "sha256": "c002fab96d6c51fc79d82ef54d73dfdf9e0db9da8d6a0a30ba218441150b57ee"
+  },
+  {
+    "path": "external_eval/README_EXTERNAL_EVAL.md",
+    "size_bytes": 1434,
+    "sha256": "784f7ffb9fe668d57fcb70c704c3cacc31869e377d6b03885f74811f7537e4c2"
+  },
+  {
+    "path": "external_eval/merge_dnsmos_scores.py",
+    "size_bytes": 1220,
+    "sha256": "744243a1209b62788ef1cd4e911d96202f335af25f5f237e033b44c34a7e569c"
+  },
+  {
+    "path": "external_eval/run_asr_wer.ps1",
+    "size_bytes": 831,
+    "sha256": "4d311afa8f200ed8788f069aa9a04975d99b37624f4129d6017610e52cac1a29"
+  },
+  {
+    "path": "external_eval/run_dnsmos_p835.ps1",
+    "size_bytes": 1344,
+    "sha256": "3f701fb87e404829b3a06df9d57037c92a59312eb54394f22a1e1b2c38b49fc3"
+  },
+  {
+    "path": "multiseed/36_THREE_SEED_Stability_Summary.ipynb",
+    "size_bytes": 2854,
+    "sha256": "84c968e3a5d1013741a5f9a5aea0d181592a4eef4bccc7bf5e85a65318594f43"
+  },
+  {
+    "path": "multiseed/README_MULTISEED.md",
+    "size_bytes": 1053,
+    "sha256": "b75e1c29035c42a4b763f29b34bd1cc5cc8510bd254e10eec03a8e9bd6ddc6e1"
+  },
+  {
+    "path": "multiseed/eval_multiseed_ood_batch.py",
+    "size_bytes": 5520,
+    "sha256": "70c7b350ad0fd740168dbd8946a7e326bc9f99bdc3cdf25b778de8de0ff7f1f2"
+  },
+  {
+    "path": "multiseed/multiseed_source_registry.json",
+    "size_bytes": 515,
+    "sha256": "0c672f49f1c165aec9618b84271cb92c09d1a720bc0ac20da2e0cfd910c7e1a6"
+  },
+  {
+    "path": "multiseed/prepare_multiseed.py",
+    "size_bytes": 6864,
+    "sha256": "d716e64135f67b4263556f801da6d3ef576531425d6737db559e067439deb79e"
+  },
+  {
+    "path": "multiseed/run_multiseed.ps1",
+    "size_bytes": 1305,
+    "sha256": "b009f465b04b5d6a98c1c1f59422a4c8b8354c65064c662c53e38b6b1bb9bafa"
+  },
+  {
+    "path": "multiseed/run_multiseed_ood.ps1",
+    "size_bytes": 1241,
+    "sha256": "c089b80446f093a808e69896ff02ab3f010a86e061f026a27b8f01a23c451986"
+  },
+  {
+    "path": "paper/contribution_claims_template.md",
+    "size_bytes": 1649,
+    "sha256": "da355acd80f920369e1d61e3152b96f5ddb6ccc5c12e2f95c3e275a30600a939"
+  },
+  {
+    "path": "paper/methods_protocol.md",
+    "size_bytes": 3880,
+    "sha256": "747fcecf938e2d3150ae28ccfef6dfb122e7fcafbdce4d4228340d8d9b8c60f9"
+  },
+  {
+    "path": "paper/paper_positioning.md",
+    "size_bytes": 1089,
+    "sha256": "867a7b5531566965a21ac8156a732cfdfe8aa086c2ffb2041047d0a8d6367d48"
+  },
+  {
+    "path": "paper/reviewer_completion_checklist.md",
+    "size_bytes": 1091,
+    "sha256": "b2bb47e566a7952847596275022b65e826155cf7ed2ca4b6a8f3a07f3942e74d"
+  }
+]

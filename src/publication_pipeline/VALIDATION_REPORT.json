@@ -1,0 +1,24 @@
+{
+  "python": {
+    "00_PREFLIGHT.py": [],
+    "controls/prepare_A4M_matched_fixed.py": [],
+    "controls/eval_custom_generator_batch.py": [],
+    "external_eval/34_export_dnsmos_audio_batch.py": [],
+    "external_eval/33_efficiency_benchmark.py": [],
+    "external_eval/32_asr_wer_batch.py": [],
+    "external_eval/merge_dnsmos_scores.py": [],
+    "diagnostics/30_oracle_snr_batch.py": [],
+    "diagnostics/publication_common.py": [],
+    "baselines/run_metricganplus_batch.py": [],
+    "baselines/prepare_frozen_baseline_inputs.py": [],
+    "baselines/evaluate_external_output_dir.py": [],
+    "multiseed/prepare_multiseed.py": [],
+    "multiseed/eval_multiseed_ood_batch.py": []
+  },
+  "notebooks": {
+    "external_eval/35_FAILURE_CASE_VISUALS.ipynb": [],
+    "diagnostics/31_ORACLE_SNR_Analysis.ipynb": [],
+    "analysis/29_FINAL_Ablation_Claims.ipynb": [],
+    "multiseed/36_THREE_SEED_Stability_Summary.ipynb": []
+  }
+}

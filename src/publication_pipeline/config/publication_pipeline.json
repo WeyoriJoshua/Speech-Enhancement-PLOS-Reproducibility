@@ -1,0 +1,85 @@
+{
+  "project_root": "${SPEECH_PROJECT_ROOT}",
+  "manifest": "${SPEECH_PROJECT_ROOT}\\ood_librispeech_dns\\manifests\\librispeech_dns_ood_frozen.csv",
+  "ood_results": "${SPEECH_PROJECT_ROOT}\\outputs\\ood_librispeech_dns_7snr_chunked256",
+  "target_snrs_db": [
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10
+  ],
+  "main_model": "A2",
+  "diagnostic_models": [
+    "A1",
+    "A3",
+    "A4",
+    "A5"
+  ],
+  "primary_adjacent_comparisons": [
+    [
+      "A0",
+      "A1"
+    ],
+    [
+      "A1",
+      "A2"
+    ],
+    [
+      "A2",
+      "A3"
+    ],
+    [
+      "A3",
+      "A4"
+    ],
+    [
+      "A4",
+      "A5"
+    ]
+  ],
+  "three_seed_systems": [
+    "A0",
+    "A2",
+    "A3",
+    "A5"
+  ],
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "chunk_seconds": 2.56,
+  "overlap_seconds": 0.64,
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 2026,
+  "matched_fixed_lambda_fallback": 0.00447,
+  "asr_systems": [
+    "Noisy",
+    "A0",
+    "A2",
+    "A3",
+    "A5"
+  ],
+  "dnsmos_systems": [
+    "Noisy",
+    "A0",
+    "A2",
+    "A3",
+    "A5"
+  ],
+  "dnsmos_snrs_db": [
+    -20,
+    -10,
+    0,
+    10
+  ],
+  "external_baselines": {
+    "MetricGAN+": "OFFICIAL_CKPT",
+    "MP-SENet": "OFFICIAL_CKPT",
+    "CMGAN": "LOCAL_RETRAIN",
+    "FullSubNet+": "OFFICIAL_CKPT_EXTERNAL_PLATFORM"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "policy": {
+    "LOCAL_RETRAIN": "trained locally under documented split/config; eligible for same-case statistics after local inference",
+    "OFFICIAL_CKPT": "official/pretrained checkpoint run locally on the frozen cases; eligible for same-case descriptive/statistical comparison",
+    "PUBLISHED_ONLY": "paper-reported number only; never enter paired case-level tests",
+    "OFFICIAL_CKPT_EXTERNAL_PLATFORM": "official checkpoint exists but official environment is not the native Windows experiment environment; run separately and document environment"
+  },
+  "baselines": [
+    {
+      "name": "MetricGAN+",
+      "provenance": "OFFICIAL_CKPT",
+      "source": "speechbrain/metricgan-plus-voicebank",
+      "implementation": "included direct adapter: run_metricganplus_batch.py"
+    },
+    {
+      "name": "MP-SENet",
+      "provenance": "OFFICIAL_CKPT",
+      "source": "https://github.com/yxlu-0102/MP-SENet",
+      "checkpoint_note": "official repository includes best_ckpt",
+      "implementation": "stage case_id.wav inputs, run official inference.py, then evaluate_external_output_dir.py"
+    },
+    {
+      "name": "CMGAN",
+      "provenance": "LOCAL_RETRAIN",
+      "source": "https://github.com/ruizhecao96/CMGAN",
+      "checkpoint_note": "do not assume a canonical current best checkpoint; locally retrain if used",
+      "implementation": "stage inputs and evaluate local outputs with evaluate_external_output_dir.py"
+    },
+    {
+      "name": "FullSubNet+",
+      "provenance": "OFFICIAL_CKPT_EXTERNAL_PLATFORM",
+      "source": "https://github.com/RookieJunChen/FullSubNet-plus",
+      "checkpoint_note": "official repository links a checkpoint; official README targets Linux/macOS",
+      "implementation": "run in its documented environment, preserve case_id.wav names, evaluate outputs locally"
+    },
+    {
+      "name": "DCCRN",
+      "provenance": "PUBLISHED_ONLY",
+      "source": "original paper/reference implementation as cited in manuscript",
+      "checkpoint_note": "no canonical adapter is asserted by this package",
+      "implementation": "published number only unless a verified official checkpoint is added"
+    }
+  ]
+}
