@@ -9,6 +9,7 @@ TARGETS = [
     ROOT / "src" / "publication_pipeline",
     ROOT / "configs",
     ROOT / "manifests",
+    ROOT / "notebooks",
 ]
 
 # Require a real Windows drive prefix (e.g. D:\\ or C:/Users), so https:// URLs
