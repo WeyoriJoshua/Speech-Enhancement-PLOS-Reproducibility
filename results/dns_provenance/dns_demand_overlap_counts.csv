@@ -1,0 +1,10 @@
+quantity,value
+all_cases,18340
+all_utterances,2620
+all_unique_noise_sources,2571
+definite_DEMAND_cases,0
+definite_DEMAND_utterances,0
+definite_DEMAND_unique_noise_sources,0
+possible_DEMAND_cases,0
+possible_DEMAND_utterances,0
+possible_DEMAND_unique_noise_sources,0
