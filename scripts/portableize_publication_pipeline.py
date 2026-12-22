@@ -1,97 +1,117 @@
-"""Remove machine-specific project roots from the publication pipeline.
+"""Portableize the publication pipeline for public release.
 
-This one-time maintenance script replaces the original hard-coded Windows project
-root with the SPEECH_PROJECT_ROOT environment variable. It intentionally fails
-closed: scripts will require the variable to be set rather than silently using an
-incorrect local directory.
+Replaces the original hard-coded Windows project root with the environment
+variable SPEECH_PROJECT_ROOT, sanitizes config/registry paths, and removes
+generated machine-local discovery/preflight reports that should not be versioned.
 
-Run from the repository root:
-
+Run from repository root:
     python scripts/portableize_publication_pipeline.py
-
-Then verify with:
-
-    python scripts/audit_public_paths.py
 """
 
 from __future__ import annotations
 
 from pathlib import Path
+import json
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
 PIPELINE = ROOT / "src" / "publication_pipeline"
+OLD = r"D:\PAPERS\SPEECH\low_snr_speech_enhancement"
 
-OLD = r'D:\PAPERS\SPEECH\low_snr_speech_enhancement'
+PY_SUFFIXES = {".py"}
+PS_SUFFIXES = {".ps1"}
+TEXT_SUFFIXES = {".json", ".md", ".txt", ".yaml", ".yml"}
 
-PY_PATTERNS = [
-    re.compile(r'(?m)^(s*)PROJECT_ROOTs*=s*Path(r["\']D:\\PAPERS\\SPEECH\\low_snr_speech_enhancement["\'])s*$'),
-    re.compile(r'(?m)^(s*)ROOTs*=s*Path(r["\']D:\\PAPERS\\SPEECH\\low_snr_speech_enhancement["\'])s*$'),
+GENERATED_LOCAL_REPORTS = [
+    PIPELINE / "preflight_report.csv",
+    PIPELINE / "multiseed" / "multiseed_discovery_report.json",
 ]
 
-PS_PATTERN = re.compile(
-    r'(?m)^(s*)\$(ROOT|PROJECT_ROOT)s*=s*["\']D:\\PAPERS\\SPEECH\\low_snr_speech_enhancement["\']s*$'
-)
 
-
-def ensure_python_os_import(text: str) -> str:
-    if re.search(r'(?m)^imports+os(?:s|,|$)', text) or re.search(r'(?m)^froms+oss+import', text):
+def ensure_import_os(text: str) -> str:
+    if re.search(r"(?m)^\s*import\s+os(?:\s|,|$)", text) or re.search(r"(?m)^\s*from\s+os\s+import\b", text):
         return text
 
     lines = text.splitlines()
-    insert_at = 0
-
-    # Preserve shebang/encoding/future imports.
+    idx = 0
     if lines and lines[0].startswith("#!"):
-        insert_at = 1
-    while insert_at < len(lines) and (
-        lines[insert_at].startswith("# -*-")
-        or lines[insert_at].startswith("# coding")
-        or lines[insert_at].startswith("from __future__ import")
+        idx = 1
+    while idx < len(lines) and (
+        lines[idx].startswith("# -*-")
+        or lines[idx].startswith("# coding")
+        or lines[idx].startswith("from __future__ import")
+        or lines[idx].strip() == ""
     ):
-        insert_at += 1
-
-    # Insert close to existing imports.
-    lines.insert(insert_at, "import os")
+        idx += 1
+    lines.insert(idx, "import os")
     return "\n".join(lines) + ("\n" if text.endswith("\n") else "")
 
 
 def portableize_python(path: Path) -> bool:
-    text = path.read_text(encoding="utf-8")
+    text = path.read_text(encoding="utf-8", errors="replace")
     original = text
-    changed = False
 
-    for pattern in PY_PATTERNS:
-        def repl(m):
-            nonlocal changed
-            changed = True
-            indent = m.group(1)
-            name = "PROJECT_ROOT" if "PROJECT_ROOT" in m.group(0) else "ROOT"
-            return (
-                f'{indent}{name} = Path(os.environ.get("SPEECH_PROJECT_ROOT", "")).expanduser().resolve()\n'
-                f'{indent}if not os.environ.get("SPEECH_PROJECT_ROOT"):\n'
-                f'{indent}    raise RuntimeError("Set SPEECH_PROJECT_ROOT to the local research-project root before running this script.")'
-            )
-        text = pattern.sub(repl, text)
+    # Match ROOT / PROJECT_ROOT assignments with arbitrary spaces.
+    pattern = re.compile(
+        r'(?m)^(?P<indent>\s*)(?P<name>ROOT|PROJECT_ROOT)\s*=\s*Path\(r["\']'
+        + re.escape(OLD)
+        + r'["\']\)\s*$'
+    )
 
-    if changed:
-        text = ensure_python_os_import(text)
+    def repl(m: re.Match[str]) -> str:
+        indent = m.group("indent")
+        name = m.group("name")
+        return (
+            f'{indent}{name} = Path(os.environ["SPEECH_PROJECT_ROOT"]).expanduser().resolve()'
+        )
+
+    text = pattern.sub(repl, text)
+
+    if text != original:
+        text = ensure_import_os(text)
         path.write_text(text, encoding="utf-8", newline="\n")
-    return text != original
+        return True
+    return False
 
 
 def portableize_powershell(path: Path) -> bool:
-    text = path.read_text(encoding="utf-8")
+    text = path.read_text(encoding="utf-8", errors="replace")
     original = text
 
-    def repl(m):
-        indent, var = m.group(1), m.group(2)
-        return (
-            f"{indent}${var} = $env:SPEECH_PROJECT_ROOT\n"
-            f'{indent}if (-not ${var}) {{ throw "Set SPEECH_PROJECT_ROOT to the local research-project root before running this script." }}'
-        )
+    # Replace only the exact project-root assignment, not URLs.
+    pattern = re.compile(
+        r'(?m)^(?P<indent>\s*)\$(?P<name>ROOT|PROJECT_ROOT)\s*=\s*["\']'
+        + re.escape(OLD)
+        + r'["\']\s*$'
+    )
 
-    text = PS_PATTERN.sub(repl, text)
+    def repl(m: re.Match[str]) -> str:
+        indent = m.group("indent")
+        name = m.group("name")
+        return (
+            f'{indent}${name} = $env:SPEECH_PROJECT_ROOT\n'
+            f'{indent}if (-not ${name}) {{ throw "Set SPEECH_PROJECT_ROOT before running this script." }}'
+        ).replace("\\$", "$")
+
+    text = pattern.sub(repl, text)
+
+    if text != original:
+        path.write_text(text, encoding="utf-8", newline="\n")
+        return True
+    return False
+
+
+def portableize_text(path: Path) -> bool:
+    text = path.read_text(encoding="utf-8", errors="replace")
+    original = text
+
+    # Public docs/configs should contain a portable token, not a machine path.
+    text = text.replace(OLD, "${SPEECH_PROJECT_ROOT}".replace("\\$", "$"))
+    text = text.replace(OLD.replace("\\", "\\\\"), "${SPEECH_PROJECT_ROOT}".replace("\\$", "$"))
+
+    # Replace abbreviated Windows example used in docs.
+    text = text.replace(r'D:\...\', r'<PROJECT_ROOT>\')
+
     if text != original:
         path.write_text(text, encoding="utf-8", newline="\n")
         return True
@@ -102,18 +122,35 @@ def main() -> None:
     if not PIPELINE.exists():
         raise SystemExit(f"Pipeline not found: {PIPELINE}")
 
+    removed = []
+    for path in GENERATED_LOCAL_REPORTS:
+        if path.exists():
+            path.unlink()
+            removed.append(path.relative_to(ROOT))
+
     changed = []
     for path in PIPELINE.rglob("*"):
         if not path.is_file():
             continue
-        if path.suffix.lower() == ".py" and portableize_python(path):
-            changed.append(path)
-        elif path.suffix.lower() == ".ps1" and portableize_powershell(path):
-            changed.append(path)
+        suffix = path.suffix.lower()
+        changed_now = False
+        if suffix in PY_SUFFIXES:
+            changed_now = portableize_python(path)
+        elif suffix in PS_SUFFIXES:
+            changed_now = portableize_powershell(path)
+        elif suffix in TEXT_SUFFIXES:
+            changed_now = portableize_text(path)
+
+        if changed_now:
+            changed.append(path.relative_to(ROOT))
 
     print(f"Updated {len(changed)} files.")
     for path in changed:
-        print(path.relative_to(ROOT))
+        print("UPDATED", path)
+
+    print(f"Removed {len(removed)} generated local reports.")
+    for path in removed:
+        print("REMOVED", path)
 
 
 if __name__ == "__main__":
