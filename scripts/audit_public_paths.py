@@ -1,4 +1,4 @@
-"""Audit the public repository for machine-specific absolute paths."""
+"""Audit public text/code artifacts for machine-specific Windows absolute paths."""
 
 from pathlib import Path
 import re
@@ -11,15 +11,14 @@ TARGETS = [
     ROOT / "manifests",
 ]
 
-PATTERNS = [
-    re.compile(r"[A-Za-z]:\\"),
-    re.compile(r"[A-Za-z]:/"),
-    re.compile(r"C:/Users/", re.I),
-]
+# Require a real Windows drive prefix (e.g. D:\\ or C:/Users), so https:// URLs
+# are not falsely classified as Windows paths.
+WINDOWS_ABS = re.compile(r'(?<![A-Za-z0-9])(?:[A-Za-z]:\\\\|[A-Za-z]:/(?!/))')
+WINDOWS_USER = re.compile(r'(?i)(?:[A-Za-z]:\\\\Users\\\\|[A-Za-z]:/Users/)')
 
 TEXT_SUFFIXES = {
     ".py", ".ps1", ".json", ".yaml", ".yml", ".txt", ".md", ".csv",
-    ".toml", ".ini", ".cfg", ".sh"
+    ".toml", ".ini", ".cfg", ".sh", ".ipynb"
 }
 
 hits = []
@@ -34,14 +33,14 @@ for base in TARGETS:
         except OSError:
             continue
         for number, line in enumerate(lines, 1):
-            if any(p.search(line) for p in PATTERNS):
+            if WINDOWS_ABS.search(line) or WINDOWS_USER.search(line):
                 hits.append((path.relative_to(ROOT), number, line.strip()))
 
 if hits:
-    print("FAIL: machine-specific absolute paths remain:")
+    print("FAIL: machine-specific Windows absolute paths remain:")
     for path, number, line in hits:
         print(f"{path}:{number}")
         print(f"    {line}")
     sys.exit(1)
 
-print("PASS: no Windows absolute paths detected in publication text/code artifacts.")
+print("PASS: no machine-specific Windows absolute paths detected in public text/code artifacts.")
