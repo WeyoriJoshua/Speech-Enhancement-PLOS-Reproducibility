@@ -1,0 +1,35 @@
+notebook,status,note
+00_Environment_Setup_and_Check_v2.ipynb,included,source-only; outputs stripped; paths portableized
+01_Data_Manifests_and_LowSNR_Testset_v2.ipynb,included,source-only; outputs stripped; paths portableized
+02_A0_UNet_Training_v2.ipynb,included,source-only; outputs stripped; paths portableized
+03_A0_Evaluation_v2.ipynb,included,source-only; outputs stripped; paths portableized
+04_A1_PhaseAware_UNet_Training_CONTROLLED_v2.ipynb,included,source-only; outputs stripped; paths portableized
+05_A1_PhaseAware_Evaluation_CONTROLLED_v2.ipynb,included,source-only; outputs stripped; paths portableized
+06_A0_vs_A1_Comparison_CONTROLLED_v2.ipynb,included,source-only; outputs stripped; paths portableized
+07_A0_Reevaluation_COMMON_PIPELINE.ipynb,included,source-only; outputs stripped; paths portableized
+08_A0_vs_A1_FINAL_COMMON_PIPELINE.ipynb,included,source-only; outputs stripped; paths portableized
+09_A2_Contextual_PhaseAware_Training.ipynb,included,source-only; outputs stripped; paths portableized
+10_A2_Contextual_PhaseAware_Evaluation.ipynb,included,source-only; outputs stripped; paths portableized
+11_A1_vs_A2_Controlled_Comparison.ipynb,included,source-only; outputs stripped; paths portableized
+12_A0_A1_A2_Cumulative_Summary.ipynb,included,source-only; outputs stripped; paths portableized
+13_A3_SNR_Conditioned_Training.ipynb,included,source-only; outputs stripped; paths portableized
+14_A3_SNR_Conditioned_Evaluation.ipynb,included,source-only; outputs stripped; paths portableized
+15_A2_vs_A3_Controlled_Comparison.ipynb,included,source-only; outputs stripped; paths portableized
+16_A0_A1_A2_A3_Cumulative_Summary.ipynb,included,source-only; outputs stripped; paths portableized
+17_A4_Fixed_Adversarial_Training.ipynb,included,source-only; outputs stripped; paths portableized
+18_A4_Fixed_Adversarial_Evaluation.ipynb,included,source-only; outputs stripped; paths portableized
+19_A3_vs_A4_Controlled_Comparison.ipynb,included,source-only; outputs stripped; paths portableized
+20_A0_A1_A2_A3_A4_Cumulative_Summary.ipynb,included,source-only; outputs stripped; paths portableized
+21_A5_SNR_Adaptive_Adversarial_Training.ipynb,included,source-only; outputs stripped; paths portableized
+22_A5_SNR_Adaptive_Adversarial_Evaluation.ipynb,included,source-only; outputs stripped; paths portableized
+23_A4_vs_A5_Controlled_Comparison.ipynb,included,source-only; outputs stripped; paths portableized
+24_A0_A1_A2_A3_A4_A5_Cumulative_Summary.ipynb,included,source-only; outputs stripped; paths portableized
+25_DNS_OOD_Setup_and_Frozen_Mixtures_CORRECTED.ipynb,included,source-only; outputs stripped; paths portableized
+26A_OOD_7SNR_Checkpoint_Loader_Preflight.ipynb,included,source-only; outputs stripped; paths portableized
+26_OOD_7SNR_Evaluation_CHUNKED_SAFE.ipynb,included,source-only; outputs stripped; paths portableized
+27_OOD_7SNR_FINAL_Statistics_CHUNKED.ipynb,included,source-only; outputs stripped; paths portableized
+28_OOD_7SNR_FINAL_Reproducibility_Audit_CHUNKED.ipynb,included,source-only; outputs stripped; paths portableized
+DNS_DEMAND_Provenance_and_Sensitivity_Audit.ipynb,included,source-only; outputs stripped; paths portableized
+26_OOD_7SNR_Evaluation_A0_to_A5.ipynb,excluded,superseded by final/chunked notebook
+27_OOD_7SNR_Statistics_and_Plots.ipynb,excluded,superseded by final/chunked notebook
+28_OOD_7SNR_Reproducibility_Audit.ipynb,excluded,superseded by final/chunked notebook
