@@ -21,8 +21,8 @@ secrets.*
 local_config.*
 
 # Raw third-party datasets
-data/
-datasets/
+/data/
+/datasets/
 DNS-Challenge/datasets/
 LibriSpeech/
 VoiceBank/
@@ -52,3 +52,21 @@ __pycache__/
 
 # Accidental local pipeline copies
 publication_pipeline_TEMP/
+
+# Local experiment resources
+/outputs/
+/DS_10283_2791/
+/test-clean/
+/DNS-Challenge/
+/ood_librispeech_dns/
+/speech_pub_env/
+/multiseed_generated/
+/multiseed_evaluation_generated/
+/matched_control_sources/
+/external_models/
+/external_baseline_staging/
+*.pt
+*.pth
+*.ckpt
+/src/publication_pipeline/preflight_report.csv
+/src/publication_pipeline/multiseed/multiseed_discovery_report.json

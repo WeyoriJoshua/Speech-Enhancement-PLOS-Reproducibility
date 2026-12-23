@@ -1,0 +1,28 @@
+experiment:
+  name: a0_voicebank
+  seed: 42
+  output_dir: outputs/a0_voicebank
+
+data:
+  train_manifest: manifests/voicebank/train.csv
+  val_manifest: manifests/voicebank/val.csv
+  sample_rate: 16000
+  segment_seconds: 2.56
+  num_workers: 4
+
+stft:
+  n_fft: 512
+  win_length: 400
+  hop_length: 100
+
+model:
+  base_channels: 16
+  depth: 4
+
+training:
+  batch_size: 16
+  epochs: 100
+  lr: 0.0002
+  weight_decay: 0.00001
+  early_stopping_patience: 12
+  gradient_clip_norm: 5.0

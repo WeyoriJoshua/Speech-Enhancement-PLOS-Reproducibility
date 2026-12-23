@@ -1,0 +1,10 @@
+{
+    "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "pytorch_version": "2.5.1+cu121",
+    "cuda_version": "12.1",
+    "cuda_available": true,
+    "cudnn_version": 90100,
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+}

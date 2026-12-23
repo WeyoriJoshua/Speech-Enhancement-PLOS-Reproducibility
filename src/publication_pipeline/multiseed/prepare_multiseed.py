@@ -1,4 +1,4 @@
-import argparse, json, re, shutil
+import argparse, json, re, shutil, os
 from pathlib import Path
 
 HERE=Path(__file__).resolve().parent
@@ -119,7 +119,7 @@ def main():
     args=ap.parse_args()
 
     reg=load_registry()
-    root=Path(reg["project_root"])
+    root=Path(os.environ["SPEECH_PROJECT_ROOT"]).expanduser().resolve()
 
     if args.discover or not args.prepare:
         report={}
@@ -153,6 +153,7 @@ def main():
                 )
         else:
             src=Path(src_value)
+            if not src.is_absolute(): src=Path(__file__).resolve().parents[3]/src
 
         if not src.exists():
             raise FileNotFoundError(src)

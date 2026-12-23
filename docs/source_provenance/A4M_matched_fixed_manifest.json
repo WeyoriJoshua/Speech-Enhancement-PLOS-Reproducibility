@@ -1,0 +1,14 @@
+{
+  "control_name": "A4M",
+  "purpose": "fixed-adversarial control matched to A5 average adversarial strength",
+  "source_file": "17_A4_Fixed_Adversarial_Training.ipynb",
+  "patched_file": "matched_control_sources/17_A4_Fixed_Adversarial_Training_A4M_matched_fixed.ipynb",
+  "fixed_lambda_adv": 0.0053979084822836755,
+  "lambda_source": "explicit_cli",
+  "new_output_token": "a4m_matched_fixed_adversarial",
+  "replacements": [
+    "output token: a4_fixed_adversarial -> a4m_matched_fixed_adversarial",
+    "lambda_adv assignments changed: 1"
+  ],
+  "instruction": "Run the patched source exactly as the original A4 training source. Do not alter any other hyperparameter."
+}

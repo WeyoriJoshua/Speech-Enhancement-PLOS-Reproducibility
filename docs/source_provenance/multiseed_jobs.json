@@ -1,0 +1,130 @@
+[
+  {
+    "system": "A0",
+    "seed": 42,
+    "status": "existing_reference_seed",
+    "source": "02_A0_UNet_Training_v2.ipynb",
+    "generated_source": null,
+    "output_token": "a0_voicebank"
+  },
+  {
+    "system": "A0",
+    "seed": 2026,
+    "status": "prepared",
+    "source": "02_A0_UNet_Training_v2.ipynb",
+    "generated_source": "multiseed_generated/A0_seed2026_02_A0_UNet_Training_v2.ipynb",
+    "output_token": "a0_voicebank_seed2026",
+    "replacement_audit": [
+      "output_token->a0_voicebank_seed2026",
+      "seed_replacements=1"
+    ]
+  },
+  {
+    "system": "A0",
+    "seed": 3407,
+    "status": "prepared",
+    "source": "02_A0_UNet_Training_v2.ipynb",
+    "generated_source": "multiseed_generated/A0_seed3407_02_A0_UNet_Training_v2.ipynb",
+    "output_token": "a0_voicebank_seed3407",
+    "replacement_audit": [
+      "output_token->a0_voicebank_seed3407",
+      "seed_replacements=1"
+    ]
+  },
+  {
+    "system": "A2",
+    "seed": 42,
+    "status": "existing_reference_seed",
+    "source": "09_A2_Contextual_PhaseAware_Training.ipynb",
+    "generated_source": null,
+    "output_token": "a2_contextual_phaseaware"
+  },
+  {
+    "system": "A2",
+    "seed": 2026,
+    "status": "prepared",
+    "source": "09_A2_Contextual_PhaseAware_Training.ipynb",
+    "generated_source": "multiseed_generated/A2_seed2026_09_A2_Contextual_PhaseAware_Training.ipynb",
+    "output_token": "a2_contextual_phaseaware_seed2026",
+    "replacement_audit": [
+      "output_token->a2_contextual_phaseaware_seed2026",
+      "seed_replacements=1"
+    ]
+  },
+  {
+    "system": "A2",
+    "seed": 3407,
+    "status": "prepared",
+    "source": "09_A2_Contextual_PhaseAware_Training.ipynb",
+    "generated_source": "multiseed_generated/A2_seed3407_09_A2_Contextual_PhaseAware_Training.ipynb",
+    "output_token": "a2_contextual_phaseaware_seed3407",
+    "replacement_audit": [
+      "output_token->a2_contextual_phaseaware_seed3407",
+      "seed_replacements=1"
+    ]
+  },
+  {
+    "system": "A3",
+    "seed": 42,
+    "status": "existing_reference_seed",
+    "source": "13_A3_SNR_Conditioned_Training.ipynb",
+    "generated_source": null,
+    "output_token": "a3_snr_conditioned"
+  },
+  {
+    "system": "A3",
+    "seed": 2026,
+    "status": "prepared",
+    "source": "13_A3_SNR_Conditioned_Training.ipynb",
+    "generated_source": "multiseed_generated/A3_seed2026_13_A3_SNR_Conditioned_Training.ipynb",
+    "output_token": "a3_snr_conditioned_seed2026",
+    "replacement_audit": [
+      "output_token->a3_snr_conditioned_seed2026",
+      "seed_replacements=1"
+    ]
+  },
+  {
+    "system": "A3",
+    "seed": 3407,
+    "status": "prepared",
+    "source": "13_A3_SNR_Conditioned_Training.ipynb",
+    "generated_source": "multiseed_generated/A3_seed3407_13_A3_SNR_Conditioned_Training.ipynb",
+    "output_token": "a3_snr_conditioned_seed3407",
+    "replacement_audit": [
+      "output_token->a3_snr_conditioned_seed3407",
+      "seed_replacements=1"
+    ]
+  },
+  {
+    "system": "A5",
+    "seed": 42,
+    "status": "existing_reference_seed",
+    "source": "21_A5_SNR_Adaptive_Adversarial_Training.ipynb",
+    "generated_source": null,
+    "output_token": "a5_snr_adaptive_adversarial"
+  },
+  {
+    "system": "A5",
+    "seed": 2026,
+    "status": "prepared",
+    "source": "21_A5_SNR_Adaptive_Adversarial_Training.ipynb",
+    "generated_source": "multiseed_generated/A5_seed2026_21_A5_SNR_Adaptive_Adversarial_Training.ipynb",
+    "output_token": "a5_snr_adaptive_adversarial_seed2026",
+    "replacement_audit": [
+      "output_token->a5_snr_adaptive_adversarial_seed2026",
+      "seed_replacements=1"
+    ]
+  },
+  {
+    "system": "A5",
+    "seed": 3407,
+    "status": "prepared",
+    "source": "21_A5_SNR_Adaptive_Adversarial_Training.ipynb",
+    "generated_source": "multiseed_generated/A5_seed3407_21_A5_SNR_Adaptive_Adversarial_Training.ipynb",
+    "output_token": "a5_snr_adaptive_adversarial_seed3407",
+    "replacement_audit": [
+      "output_token->a5_snr_adaptive_adversarial_seed3407",
+      "seed_replacements=1"
+    ]
+  }
+]

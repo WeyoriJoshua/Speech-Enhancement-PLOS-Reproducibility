@@ -1,9 +1,9 @@
 $ErrorActionPreference="Stop"
 $ROOT = $env:SPEECH_PROJECT_ROOT
 if (-not $ROOT) { throw "Set SPEECH_PROJECT_ROOT to the local research-project root before running this script." }
-$PY=Join-Path $ROOT "speech_pub_env\Scripts\python.exe"
-$EXPORT=Join-Path $ROOT "SPEECH_PUBLICATION_FINAL_PIPELINE\external_eval\34_export_dnsmos_audio_batch.py"
-$MERGE=Join-Path $ROOT "SPEECH_PUBLICATION_FINAL_PIPELINE\external_eval\merge_dnsmos_scores.py"
+$PY = (Get-Command python -ErrorAction Stop).Source
+$EXPORT=Join-Path $PSScriptRoot "34_export_dnsmos_audio_batch.py"
+$MERGE=Join-Path $PSScriptRoot "merge_dnsmos_scores.py"
 $DNSROOT=Join-Path $ROOT "DNS-Challenge"
 $OUT=Join-Path $ROOT "outputs\dnsmos_p835_eval"
 

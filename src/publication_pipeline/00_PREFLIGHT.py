@@ -57,7 +57,7 @@ if critical["ok"].all():
 else:
     print("\nCORE PREFLIGHT HAS FAILURES. Fix failed critical rows before running new controls.")
 
-out=ROOT/"SPEECH_PUBLICATION_FINAL_PIPELINE"/"preflight_report.csv"
+out=Path(__file__).resolve().parent/"preflight_report.csv"
 out.parent.mkdir(parents=True,exist_ok=True)
 df.to_csv(out,index=False)
 print("Saved:",out)

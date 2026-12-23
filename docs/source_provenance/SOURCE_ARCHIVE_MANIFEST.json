@@ -1,0 +1,324 @@
+{
+  "created_utc": "2026-12-23T20:13:53.187494+00:00",
+  "inventory_count": 63,
+  "included_source_files": 63,
+  "excluded_files": [],
+  "integrity_mismatches": [],
+  "files": [
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/00_PREFLIGHT.py",
+      "size_bytes": 2413,
+      "sha256": "204787bf34071bcb758ccbf6225b7f2588cbe560496aa9adc67f884892d408a1"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/PACKAGE_MANIFEST.json",
+      "size_bytes": 6222,
+      "sha256": "91d959fc85aadce0287a0da7e967c4f969f2cba31902f9c77845649d2ce32fd9"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/VALIDATION_REPORT.json",
+      "size_bytes": 925,
+      "sha256": "eac6f7662cde3bbdb2a99f2b4d53e0f5d332c4081b1c34877a4ebec7dced63ba"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/baselines/baseline_registry.json",
+      "size_bytes": 2161,
+      "sha256": "d5a239e22909431403ef2c1b344fc5dd6d643aa401035fb5a08a6505f80e65eb"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/baselines/evaluate_external_output_dir.py",
+      "size_bytes": 2401,
+      "sha256": "c58a7f32072ab4d7abbe61dce287fd3c1d148f4d55d75c25927769228c652b45"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/baselines/prepare_frozen_baseline_inputs.py",
+      "size_bytes": 1227,
+      "sha256": "7ae9ead9ac4d68681245be55c4e704ebefa7a731f967decce88c54c9f2c43480"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/baselines/run_metricganplus_all.ps1",
+      "size_bytes": 685,
+      "sha256": "fde19e1f0d6b5dab16495311544dd96426f80773651f69f8b8ab5af23464651c"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/baselines/run_metricganplus_batch.py",
+      "size_bytes": 3861,
+      "sha256": "598cf8df67b7052b75cb3c10a9b28600d8fa438722e86890d8733bee5df3e389"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/baselines/setup_official_baselines.ps1",
+      "size_bytes": 965,
+      "sha256": "ceca5a749d4f7f86ff2e69c113aa07ff4f5a5c84c700493af64d5de695395416"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/config/publication_pipeline.json",
+      "size_bytes": 1370,
+      "sha256": "c940f008fc8c2e978641b1358a6a5a385b0124bc2f88b33481a14fbd9b2062c8"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/controls/eval_custom_generator_batch.py",
+      "size_bytes": 5096,
+      "sha256": "1f88388bda84e368596088a680969245bdfe01a4dad12729e7f54afd69c5bd4a"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/controls/prepare_A4M_matched_fixed.py",
+      "size_bytes": 6234,
+      "sha256": "2677f66b69d744ccb16fd0d64c9584ff0d5a999f3e563fa3866435ab1f58c9f9"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/diagnostics/30_oracle_snr_batch.py",
+      "size_bytes": 6384,
+      "sha256": "3f0a22b70807dc7fb4afdb0d5316b070d7c158f25ecdee0f615514763d797388"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/diagnostics/publication_common.py",
+      "size_bytes": 2276,
+      "sha256": "4d7a280399908717583de6885f605020cacfa6fe499d0b0706284ef8b5afdb0c"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/diagnostics/run_oracle_snr_all.ps1",
+      "size_bytes": 738,
+      "sha256": "0c3cebd6be2b75b0cd492b753232649fbabc8d7f702e0e30f24596252ac7f8ae"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/external_eval/32_asr_wer_batch.py",
+      "size_bytes": 6861,
+      "sha256": "d26fa952b962a4055bae361edd3d8da24e5f899484cea348486ab193ec6d8c70"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/external_eval/33_efficiency_benchmark.py",
+      "size_bytes": 4732,
+      "sha256": "4a3fec159e745809df50636239dee5ac60c69fc3e180221facc3e4ec7c7e9d77"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/external_eval/34_export_dnsmos_audio_batch.py",
+      "size_bytes": 3623,
+      "sha256": "1a886406602a5a480e0818cb09eef605058b5e905d31e8640aaca9ec1983a93d"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/external_eval/merge_dnsmos_scores.py",
+      "size_bytes": 1220,
+      "sha256": "744243a1209b62788ef1cd4e911d96202f335af25f5f237e033b44c34a7e569c"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/external_eval/run_asr_wer.ps1",
+      "size_bytes": 831,
+      "sha256": "4d311afa8f200ed8788f069aa9a04975d99b37624f4129d6017610e52cac1a29"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/external_eval/run_dnsmos_p835.ps1",
+      "size_bytes": 1344,
+      "sha256": "3f701fb87e404829b3a06df9d57037c92a59312eb54394f22a1e1b2c38b49fc3"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/multiseed/eval_multiseed_ood_batch.py",
+      "size_bytes": 5520,
+      "sha256": "70c7b350ad0fd740168dbd8946a7e326bc9f99bdc3cdf25b778de8de0ff7f1f2"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/multiseed/multiseed_discovery_report.json",
+      "size_bytes": 5179,
+      "sha256": "e33641e45c47d4fd0f0f4fbe2f1ade726bc393bca0733830c555bf2fcd5776e8"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/multiseed/multiseed_source_registry.json",
+      "size_bytes": 515,
+      "sha256": "0c672f49f1c165aec9618b84271cb92c09d1a720bc0ac20da2e0cfd910c7e1a6"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/multiseed/prepare_multiseed.py",
+      "size_bytes": 6864,
+      "sha256": "d716e64135f67b4263556f801da6d3ef576531425d6737db559e067439deb79e"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/multiseed/run_multiseed.ps1",
+      "size_bytes": 1305,
+      "sha256": "b009f465b04b5d6a98c1c1f59422a4c8b8354c65064c662c53e38b6b1bb9bafa"
+    },
+    {
+      "relative_path": "SPEECH_PUBLICATION_FINAL_PIPELINE/multiseed/run_multiseed_ood.ps1",
+      "size_bytes": 1241,
+      "sha256": "c089b80446f093a808e69896ff02ab3f010a86e061f026a27b8f01a23c451986"
+    },
+    {
+      "relative_path": "configs/a0_voicebank.yaml",
+      "size_bytes": 470,
+      "sha256": "5c863b05faad4e6d65df598cb8e1c03cbd0cbeacca3870c08c259aed492c4fd3"
+    },
+    {
+      "relative_path": "download_dns3_noise_only_chunked_resume.ps1",
+      "size_bytes": 4540,
+      "sha256": "873363e93f10fa7b890819d25c60427651de38faaa2f09b3f87697072b128384"
+    },
+    {
+      "relative_path": "manifests/dataset_paths.json",
+      "size_bytes": 658,
+      "sha256": "0b6b4ec7e6d00ad89302068895de921097b49d633b073f8da6dcfba436c2086f"
+    },
+    {
+      "relative_path": "matched_control_sources/A4M_matched_fixed_manifest.json",
+      "size_bytes": 784,
+      "sha256": "8b89dbec6c79bad155440fdfea8086d8e169c78248de4555e4663cd3d913198c"
+    },
+    {
+      "relative_path": "multiseed_evaluation_generated/multiseed_evaluation_jobs.json",
+      "size_bytes": 3563,
+      "sha256": "4f01d7f5b3d3dc2100d15430050de99509990214312e808afdc7415ae77bfb73"
+    },
+    {
+      "relative_path": "multiseed_generated/multiseed_jobs.json",
+      "size_bytes": 5111,
+      "sha256": "e2152d315777ba195da656b3a5dcc7538fba96377431d82e650075b7b7231637"
+    },
+    {
+      "relative_path": "ood_eval_common.py",
+      "size_bytes": 12704,
+      "sha256": "73e1a26815ee1eef2ce40c9ddae432afc12603cfaa556481844482c7e2713baa"
+    },
+    {
+      "relative_path": "ood_eval_common_7snr.py",
+      "size_bytes": 14239,
+      "sha256": "01a03497a4c88281361cdadbd81849fde3fc114519494436f9320bdc4add540f"
+    },
+    {
+      "relative_path": "ood_librispeech_dns/manifests/librispeech_dns_ood_7snr_v2_protocol.json",
+      "size_bytes": 919,
+      "sha256": "50b51298e140b592b2f29aa0abc4ae330891da15f5411de164d6a32c5cf97d48"
+    },
+    {
+      "relative_path": "patch_multiseed_resume.py",
+      "size_bytes": 14130,
+      "sha256": "ef79cb63a15d3ab82476d8e0348545c919515673be45bcdfeb2f5f2dcde6feed"
+    },
+    {
+      "relative_path": "run_ood_all_batches.ps1",
+      "size_bytes": 1508,
+      "sha256": "a52454c78313bb540fd33e605e65a8130208c04f1aa71fc5ccdb423474ae2462"
+    },
+    {
+      "relative_path": "run_ood_chunked_batch.py",
+      "size_bytes": 7941,
+      "sha256": "b08d9225bcc7c192328ec04911beccac1d05632c777128d77bd2c6d2091097fe"
+    },
+    {
+      "relative_path": "scripts/build_voicebank_manifest.py",
+      "size_bytes": 1397,
+      "sha256": "5bb9ff3559754ac55ac26eda1f8512d4407809b4695e47926d3084b72fbecd3d"
+    },
+    {
+      "relative_path": "scripts/check_environment.py",
+      "size_bytes": 1367,
+      "sha256": "02111f17c85b0ba73d73c75544c1690fe62fcb31cbb9b88aaa6c9134e297163a"
+    },
+    {
+      "relative_path": "scripts/check_manifest.py",
+      "size_bytes": 802,
+      "sha256": "c4d474a2a4ea9f85f21ba44351fe012fbc81a57e6d75c9c5a809231359680ec3"
+    },
+    {
+      "relative_path": "scripts/evaluate_a0.py",
+      "size_bytes": 2138,
+      "sha256": "8e2267862f290a37ab6247416711c235c7abcb3055d8a96b59cd9fe694925519"
+    },
+    {
+      "relative_path": "scripts/final_ood_3seed_analysis.py",
+      "size_bytes": 20017,
+      "sha256": "232710b79c7c985fd23277cd75352a47c6dffd7ad66f6d99aa7d67e295dbe81e"
+    },
+    {
+      "relative_path": "scripts/make_low_snr_testset.py",
+      "size_bytes": 3159,
+      "sha256": "683bc277ce32295521db3bfeda03cdf46ec355c23479aaf7f8e02082c735f909"
+    },
+    {
+      "relative_path": "scripts/patch_multiseed_resume.py",
+      "size_bytes": 14130,
+      "sha256": "ef79cb63a15d3ab82476d8e0348545c919515673be45bcdfeb2f5f2dcde6feed"
+    },
+    {
+      "relative_path": "scripts/run_ood_all_batches.ps1",
+      "size_bytes": 1508,
+      "sha256": "a52454c78313bb540fd33e605e65a8130208c04f1aa71fc5ccdb423474ae2462"
+    },
+    {
+      "relative_path": "scripts/run_ood_chunked_batch.py",
+      "size_bytes": 7941,
+      "sha256": "b08d9225bcc7c192328ec04911beccac1d05632c777128d77bd2c6d2091097fe"
+    },
+    {
+      "relative_path": "scripts/smoke_test_a0.py",
+      "size_bytes": 1703,
+      "sha256": "105547f6b2600531425ba88b64095b05a97479ebd25e492a93b3e8662093db5a"
+    },
+    {
+      "relative_path": "scripts/train_a0.py",
+      "size_bytes": 2962,
+      "sha256": "aa886882db56b7fabd4604a3e7bb95c41249557eeb45caf0c194b6a9ed36a96c"
+    },
+    {
+      "relative_path": "src/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "src/audio.py",
+      "size_bytes": 518,
+      "sha256": "501d28b9b80494cfdc29df13352c22ed145553dc6d923358119b0bb82a6d8b26"
+    },
+    {
+      "relative_path": "src/data/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "src/data/paired_dataset.py",
+      "size_bytes": 1618,
+      "sha256": "d35592f03efa1ba083979fdb99ca601172083788a00eebd47923d0550c2d6c76"
+    },
+    {
+      "relative_path": "src/losses/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "src/losses/reconstruction.py",
+      "size_bytes": 144,
+      "sha256": "e3fc1b6c4e141079bb88f8e6f68ae69d7cf7e85743173d3d7e956204d800952e"
+    },
+    {
+      "relative_path": "src/metrics/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "src/metrics/objective.py",
+      "size_bytes": 960,
+      "sha256": "87968113425f071f8443c6600fd7d9f7c6e50d251d04ec606a4d4c802998dace"
+    },
+    {
+      "relative_path": "src/models/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "src/models/unet_mag.py",
+      "size_bytes": 1384,
+      "sha256": "c45d06c13e6eb638519785848aefe3bcc1bf6c8d4abee0aea13c9296b7581757"
+    },
+    {
+      "relative_path": "src/utils/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "src/utils/config.py",
+      "size_bytes": 116,
+      "sha256": "d3d559eb147ce72c2a71653db9e0b13249232a37b7de0ec128724d4b747032dc"
+    },
+    {
+      "relative_path": "src/utils/repro.py",
+      "size_bytes": 388,
+      "sha256": "e7ef0ac2bdedae7277adce2e82f47c8d9d9261d7d4f08e36a77460d273d94cd6"
+    }
+  ]
+}

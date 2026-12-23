@@ -1,7 +1,7 @@
 $ErrorActionPreference="Stop"
 $ROOT = $env:SPEECH_PROJECT_ROOT
 if (-not $ROOT) { throw "Set SPEECH_PROJECT_ROOT to the local research-project root before running this script." }
-$PY=Join-Path $ROOT "speech_pub_env\Scripts\python.exe"
+$PY = (Get-Command python -ErrorAction Stop).Source
 $MF=Join-Path $ROOT "multiseed_generated\multiseed_jobs.json"
 
 if (!(Test-Path $MF)) {

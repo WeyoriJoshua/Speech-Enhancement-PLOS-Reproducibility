@@ -1,0 +1,25 @@
+{
+  "protocol_version": "dns_ood_7snr_v2_float_sharedgain",
+  "sample_rate_hz": 16000,
+  "target_snrs_db": [
+    -20,
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10
+  ],
+  "mixture_seed": 20260917,
+  "max_utterances": null,
+  "clean_utterances": 2620,
+  "speaker_count": 40,
+  "dns_noise_files": 65302,
+  "dns_noise_dir": "DNS-Challenge/datasets/noise",
+  "librispeech_root": "test-clean/LibriSpeech/test-clean",
+  "mixture_root": "ood_librispeech_dns/frozen_mixtures_7snr_v2",
+  "audio_format": "WAV FLOAT32",
+  "noise_selection": "deterministic per utterance with near-silent rejection",
+  "snr_definition": "full-waveform reference-energy SNR after DC removal",
+  "amplitude_policy": "one shared peak-safe gain across all SNRs per utterance"
+}

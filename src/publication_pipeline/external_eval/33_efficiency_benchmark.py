@@ -6,7 +6,7 @@ import pandas as pd
 import torch
 
 PROJECT_ROOT = Path(os.environ["SPEECH_PROJECT_ROOT"]).expanduser().resolve()
-PKG=PROJECT_ROOT/"SPEECH_PUBLICATION_FINAL_PIPELINE"
+PKG=Path(__file__).resolve().parents[1]
 for p in [PROJECT_ROOT,PKG/"diagnostics"]:
     if str(p) not in sys.path: sys.path.insert(0,str(p))
 

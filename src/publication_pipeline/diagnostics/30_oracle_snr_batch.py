@@ -11,7 +11,7 @@ import pandas as pd
 import torch
 
 PROJECT_ROOT = Path(os.environ["SPEECH_PROJECT_ROOT"]).expanduser().resolve()
-PACKAGE_ROOT=PROJECT_ROOT/"SPEECH_PUBLICATION_FINAL_PIPELINE"
+PACKAGE_ROOT=Path(__file__).resolve().parents[1]
 
 for p in [PROJECT_ROOT, PACKAGE_ROOT/"diagnostics"]:
     if str(p) not in sys.path:

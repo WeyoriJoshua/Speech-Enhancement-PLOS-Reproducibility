@@ -1,13 +1,17 @@
-# Exact validated versions will replace these placeholders before archival release.
-numpy
-pandas
-scipy
-matplotlib
-torch
-torchaudio
-librosa
-soundfile
-pystoi
-pesq
-tqdm
-PyYAML
+# Observed direct dependencies; install PyTorch family separately (see README).
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
+matplotlib==3.11.1
+librosa==0.11.0
+soundfile==0.14.0
+pystoi==0.4.1
+pesq==0.0.4
+tqdm==4.70.0
+PyYAML==6.0.3
+scikit-learn==1.9.0
+nbformat==5.11.1
+nbconvert==7.17.1
+ipykernel==7.3.0
+jupyter==1.1.1
+jiwer==4.0.0

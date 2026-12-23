@@ -1,8 +1,8 @@
 $ErrorActionPreference="Stop"
 $ROOT = $env:SPEECH_PROJECT_ROOT
 if (-not $ROOT) { throw "Set SPEECH_PROJECT_ROOT to the local research-project root before running this script." }
-$PY=Join-Path $ROOT "speech_pub_env\Scripts\python.exe"
-$RUNNER=Join-Path $ROOT "SPEECH_PUBLICATION_FINAL_PIPELINE\external_eval\32_asr_wer_batch.py"
+$PY = (Get-Command python -ErrorAction Stop).Source
+$RUNNER=Join-Path $PSScriptRoot "32_asr_wer_batch.py"
 $OUT=Join-Path $ROOT "outputs\asr_wer_7snr"
 $TOTAL=18340
 

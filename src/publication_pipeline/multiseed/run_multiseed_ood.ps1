@@ -1,8 +1,8 @@
 $ErrorActionPreference="Stop"
 $ROOT = $env:SPEECH_PROJECT_ROOT
 if (-not $ROOT) { throw "Set SPEECH_PROJECT_ROOT to the local research-project root before running this script." }
-$PY=Join-Path $ROOT "speech_pub_env\Scripts\python.exe"
-$RUN=Join-Path $ROOT "SPEECH_PUBLICATION_FINAL_PIPELINE\multiseed\eval_multiseed_ood_batch.py"
+$PY = (Get-Command python -ErrorAction Stop).Source
+$RUN=Join-Path $PSScriptRoot "eval_multiseed_ood_batch.py"
 $OUT=Join-Path $ROOT "outputs\ood_multiseed"
 $TOTAL=18340
 

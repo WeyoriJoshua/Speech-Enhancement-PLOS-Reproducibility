@@ -8,19 +8,19 @@
   "systems": {
     "A0": {
       "output_token": "a0_voicebank",
-      "selected_source": null
+      "selected_source": "notebooks/02_A0_UNet_Training_v2.ipynb"
     },
     "A2": {
       "output_token": "a2_contextual_phaseaware",
-      "selected_source": null
+      "selected_source": "notebooks/09_A2_Contextual_PhaseAware_Training.ipynb"
     },
     "A3": {
       "output_token": "a3_snr_conditioned",
-      "selected_source": null
+      "selected_source": "notebooks/13_A3_SNR_Conditioned_Training.ipynb"
     },
     "A5": {
       "output_token": "a5_snr_adaptive_adversarial",
-      "selected_source": null
+      "selected_source": "notebooks/21_A5_SNR_Adaptive_Adversarial_Training.ipynb"
     }
   }
 }

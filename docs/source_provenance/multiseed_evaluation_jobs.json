@@ -1,0 +1,104 @@
+[
+  {
+    "system": "A0",
+    "seed": 2026,
+    "source": "07_A0_Reevaluation_COMMON_PIPELINE.ipynb",
+    "generated": "multiseed_evaluation_generated/A0_seed2026_Evaluation.ipynb",
+    "output_token": "a0_voicebank_seed2026",
+    "changed_cells": [
+      1
+    ],
+    "replacement_count": 2,
+    "status": "READY"
+  },
+  {
+    "system": "A0",
+    "seed": 3407,
+    "source": "07_A0_Reevaluation_COMMON_PIPELINE.ipynb",
+    "generated": "multiseed_evaluation_generated/A0_seed3407_Evaluation.ipynb",
+    "output_token": "a0_voicebank_seed3407",
+    "changed_cells": [
+      1
+    ],
+    "replacement_count": 2,
+    "status": "READY"
+  },
+  {
+    "system": "A2",
+    "seed": 2026,
+    "source": "10_A2_Contextual_PhaseAware_Evaluation.ipynb",
+    "generated": "multiseed_evaluation_generated/A2_seed2026_Evaluation.ipynb",
+    "output_token": "a2_contextual_phaseaware_seed2026",
+    "changed_cells": [
+      0,
+      2
+    ],
+    "replacement_count": 3,
+    "status": "READY"
+  },
+  {
+    "system": "A2",
+    "seed": 3407,
+    "source": "10_A2_Contextual_PhaseAware_Evaluation.ipynb",
+    "generated": "multiseed_evaluation_generated/A2_seed3407_Evaluation.ipynb",
+    "output_token": "a2_contextual_phaseaware_seed3407",
+    "changed_cells": [
+      0,
+      2
+    ],
+    "replacement_count": 3,
+    "status": "READY"
+  },
+  {
+    "system": "A3",
+    "seed": 2026,
+    "source": "14_A3_SNR_Conditioned_Evaluation.ipynb",
+    "generated": "multiseed_evaluation_generated/A3_seed2026_Evaluation.ipynb",
+    "output_token": "a3_snr_conditioned_seed2026",
+    "changed_cells": [
+      0,
+      2
+    ],
+    "replacement_count": 3,
+    "status": "READY"
+  },
+  {
+    "system": "A3",
+    "seed": 3407,
+    "source": "14_A3_SNR_Conditioned_Evaluation.ipynb",
+    "generated": "multiseed_evaluation_generated/A3_seed3407_Evaluation.ipynb",
+    "output_token": "a3_snr_conditioned_seed3407",
+    "changed_cells": [
+      0,
+      2
+    ],
+    "replacement_count": 3,
+    "status": "READY"
+  },
+  {
+    "system": "A5",
+    "seed": 2026,
+    "source": "22_A5_SNR_Adaptive_Adversarial_Evaluation.ipynb",
+    "generated": "multiseed_evaluation_generated/A5_seed2026_Evaluation.ipynb",
+    "output_token": "a5_snr_adaptive_adversarial_seed2026",
+    "changed_cells": [
+      0,
+      2
+    ],
+    "replacement_count": 3,
+    "status": "READY"
+  },
+  {
+    "system": "A5",
+    "seed": 3407,
+    "source": "22_A5_SNR_Adaptive_Adversarial_Evaluation.ipynb",
+    "generated": "multiseed_evaluation_generated/A5_seed3407_Evaluation.ipynb",
+    "output_token": "a5_snr_adaptive_adversarial_seed3407",
+    "changed_cells": [
+      0,
+      2
+    ],
+    "replacement_count": 3,
+    "status": "READY"
+  }
+]
